@@ -56,24 +56,7 @@ The core gap is the **lack of an integrated, intelligent system** that continuou
 | 👩‍⚕️ | **Caregiver and doctor dashboard** | Shows health readings, historical trends, environmental conditions, risk indicators and emergency events, so caregivers can monitor patients remotely. |
 
 ### 🔄 How it works
-
-```mermaid
-flowchart LR
-    BAND["⌚ Smart band<br/>MAX30102 · MPU6050 · ESP32"]
-    ROBOT["🤖 Robot<br/>DHT22 · voice · servos"]
-    CLOUD["☁️ Wireless data transmission"]
-    AI["🧠 AI risk analysis<br/>patterns and risks"]
-    ALERT["🚨 Alerts and events"]
-    DASH["👩‍⚕️ Caregiver and doctor dashboard"]
-    CHECK["🗣️ Robot check-ins and assistance<br/>powered by VOKA"]
-
-    BAND --> CLOUD
-    ROBOT --> CLOUD
-    CLOUD --> AI
-    AI --> ALERT
-    ALERT --> DASH
-    ALERT --> CHECK
-```
+[![Architecture diagram of pragyapriyasahoo/voka](https://gitdiagram.com/pragyapriyasahoo/voka/diagram.png)](https://gitdiagram.com/pragyapriyasahoo/voka?utm_source=readme&utm_medium=picture)
 
 🎯 **The goal:** move healthcare from **passive monitoring** to **proactive assistance**. Wearable technology, AI analysis, robotics and remote supervision work together in one system.
 
