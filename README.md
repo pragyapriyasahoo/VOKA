@@ -56,7 +56,7 @@ The core gap is the **lack of an integrated, intelligent system** that continuou
 | 👩‍⚕️ | **Caregiver and doctor dashboard** | Shows health readings, historical trends, environmental conditions, risk indicators and emergency events, so caregivers can monitor patients remotely. |
 
 ### 🔄 How it works
-[![Architecture diagram of pragyapriyasahoo/voka](https://gitdiagram.com/pragyapriyasahoo/voka/diagram.png)](https://gitdiagram.com/pragyapriyasahoo/voka?utm_source=readme&utm_medium=picture)
+
 
 🎯 **The goal:** move healthcare from **passive monitoring** to **proactive assistance**. Wearable technology, AI analysis, robotics and remote supervision work together in one system.
 
